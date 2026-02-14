@@ -23,10 +23,10 @@
   "homepage": "",
   "dependencies": {
     "body-parser": "^1.19.0",
-    "cookie-parser": "^1.4.6",
+    "cookie-parser": "^1.4.7",
     "dotenv": "^8.2.0",
     "ejs": "^3.0.2",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "lodash": "^4.17.20",
     "nodemon": "^2.0.3"
   }
